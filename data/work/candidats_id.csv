@@ -1,4 +1,4 @@
-id_candidat,nom_candidat,prenom_candidat,date_naissance_candidat
+candidat_id,candidat_nom,candidat_prenom,candidat_date_naissance
 1,BENOISTON,Armelle,1945-05-06
 2,BERTRAND,Jean-Michel,1943-08-06
 3,BESSON,Marie-France,1956-10-17
@@ -24401,3 +24401,10 @@ id_candidat,nom_candidat,prenom_candidat,date_naissance_candidat
 24400,PROVENDIER,Rémi,1971-12-24
 24401,DAPRILE,Rafaele,2005-07-06
 24402,HERBAL,Nayel,2001-04-21
+24403,VÉZIÈS,Séverine,1973-09-10
+24404,FOURDRINIER,Théa,1997-10-15
+24405,VIANCIN,Maxime,1990-03-19
+24406,MORA,Pascal,1972-10-21
+24407,ALAME,Ghina,1983-01-01
+24408,CHALEIL- - DOS RAMOS,Kévin,1992-02-12
+24409,COLLON,Stéphane,1979-08-21
