@@ -64,7 +64,7 @@ def transpose_columns(df,fixed_cols,sep_col = "."):
     
 def pct_cols(df):
     '''
-    transforme les colonnes contenant "%" en float et divise par 100
+    transforme les colonnes contenant "%" en float
 
             Parameters:
                     df: dataframe source
@@ -134,7 +134,7 @@ def normalize_name_columns(
             
             if '_prenom' in col:
                 df[col] = df[col].str.title().str.strip()
-            elif '_nom' in col:
+            elif 'nom' in col:
                 df[col] = df[col].str.upper().str.strip()
     
     return df
@@ -280,3 +280,24 @@ def add_new_candidates_id(df_id,new_df, cols=['candidat_nom', 'candidat_prenom',
         df_id = pd.concat([df_id, new_trios], ignore_index=True)
     print('{0} candidats ajoutés'.format(len(new_trios)))
     return df_id
+    
+def extract_nom(val):
+    mots = val.split()
+
+    if len(mots) < 3:
+        return None
+
+    # deuxième mot
+    nom = mots[1]
+
+    # si longueur <= 3, concatène avec le mot suivant
+    if len(nom) <= 3 and len(mots) > 2:
+        nom = f"{nom} {mots[2]}"
+
+    return nom
+    
+def en_nombre(serie):
+    s = (serie.astype(str)
+              .str.replace(r"[\s%\-]", "", regex=True)     # enlève espaces et % et -
+              .str.replace(",", ".", regex=False))       # virgule décimale -> point
+    return pd.to_numeric(s, errors="coerce").astype("float64")
