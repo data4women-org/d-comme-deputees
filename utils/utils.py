@@ -5,6 +5,8 @@ import numpy as np
 import re
 from typing import List
 import unicodedata
+from uuid import uuid5, NAMESPACE_DNS
+
 
 def transpose_columns(df,fixed_cols,sep_col = "."):
     '''
@@ -131,6 +133,8 @@ def normalize_name_columns(
             )
             # Replace hyphens with spaces
             df[col] = df[col].str.replace('-', ' ', regex=False)
+            # Replace ',' with empty value
+            df[col] = df[col].str.replace(',', '', regex=False)
             
             if '_prenom' in col:
                 df[col] = df[col].str.title().str.strip()
@@ -295,6 +299,90 @@ def extract_nom(val):
         nom = f"{nom} {mots[2]}"
 
     return nom
+    
+def add_new_candidates_uuid(
+    df_id,
+    new_df,
+    cols=['candidat_nom', 'candidat_prenom', 'candidat_date_naissance']
+):
+    """
+    Ajoute les nouveaux candidats au référentiel des ids.
+
+    Parameters
+    ----------
+    df_id : pd.DataFrame
+        Référentiel des candidats contenant la colonne candidat_id.
+
+    new_df : pd.DataFrame
+        DataFrame contenant les candidats à prendre en compte.
+
+    cols : list[str]
+        Colonnes permettant d'identifier un candidat.
+        Peut être utilisé aussi bien pour les candidats que pour les remplaçants.
+
+    Returns
+    -------
+    pd.DataFrame
+        Référentiel mis à jour.
+    """
+
+    # Récupération des valeurs distinctes
+    trios_values = new_df[cols].drop_duplicates().copy()
+
+    # Harmonisation éventuelle des colonnes remplaçant -> candidat
+    trios_values = trios_values.rename(columns={
+        'remplacant_nom': 'candidat_nom',
+        'remplacant_prenom': 'candidat_prenom',
+        'remplacant_date_naissance': 'candidat_date_naissance'
+    })
+
+    # Recherche des nouveaux candidats
+    new_trios = (
+        trios_values.merge(
+            df_id[
+                [
+                    'candidat_nom',
+                    'candidat_prenom',
+                    'candidat_date_naissance'
+                ]
+            ],
+            on=[
+                'candidat_nom',
+                'candidat_prenom',
+                'candidat_date_naissance'
+            ],
+            how='left',
+            indicator=True
+        )
+        .query('_merge == "left_only"')
+        .drop(columns=['_merge'])
+    )
+
+    if len(new_trios) > 0:
+
+        def build_uuid(row):
+            key = (
+                f"{row['candidat_nom']}|"
+                f"{row['candidat_prenom']}|"
+                f"{row['candidat_date_naissance']}"
+            )
+
+            return str(uuid5(NAMESPACE_DNS, key))
+
+        new_trios.insert(
+            0,
+            "candidat_id",
+            new_trios.apply(build_uuid, axis=1)
+        )
+
+        df_id = pd.concat(
+            [df_id, new_trios],
+            ignore_index=True
+        )
+
+    print(f"{len(new_trios)} candidats ajoutés")
+
+    return df_id
     
 def en_nombre(serie):
     s = (serie.astype(str)

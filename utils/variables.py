@@ -182,14 +182,14 @@ cols_pct = [
 # Define the corrections once
 FIRSTNAME_CORRECTIONS = [
     ('BOUTRIN', 'Louis', 'Georges Louis'),
-    ('BRIVARY', 'Anne', 'Anne-Isabelle'),
+    ('BRIVARY', 'Anne', 'Anne Isabelle'),
     ('CAROLE', 'Francis', 'Luc Francis'),
     ('FLEURY', 'Michel', 'Michel Guillaume'),
     ('VIAULE', 'Serge', 'Sergi'),
-    ('LOMBARD', 'Didier, Michel', 'Didier'),
-    ('DEROCHE', 'François', 'François-Xavier'),
-    ('CASSETTE', 'Danielle', 'Danièle'),
-    ('CAMONIN', 'Jean', 'Jean-Louis'),
+    ('LOMBARD', 'Didier Michel', 'Didier'),
+    ('DEROCHE', 'Francois', 'Francois Xavier'),
+    ('CASSETTE', 'Danielle', 'Daniele'),
+    ('CAMONIN', 'Jean', 'Jean Louis'),
     ('JEANDENAND', 'Floriane', 'Florianne'),
     ('BARONNE MARIE LOUISE MARIANI', '', 'Marie Louise'),
     ('BARON MARIANI', '', 'Antoine'),
@@ -221,7 +221,6 @@ clean_prenoms = {
     'Didier, michel':  'Didier',
     'Florence Jacqueline Chantal':  'Florence',
     'J.Felix':  'Jean Felix',
-    'J.François':  'Jean Francois',
     'J.Francois':  'Jean Francois',
     'J.Marc':  'Jean Marc',
     'Jean Marc':  'Jean Marc',
@@ -246,14 +245,18 @@ clean_prenoms = {
     'M.Josee':  'Marie Jose',
     'M.Michele':  'Marie Michele',
     'M.Renee':  'Marie Renee',
-    'M.Thérèse':  'Marie Therese',
+    'M.Therese':  'Marie Therese',
     'Michele Marie Rose Albertine':  'Michele',
     'M.Claude':  'Marie Claude',
     'M.Louise':  'Marie Louise',
     'M. Christine':  'Marie Christine',
     'M.Claire':  'Marie Claire',
     'M.France':  'Marie France',
-    'M.George':  'Marie George'
+    'M.George':  'Marie George',
+    'M. Reine': 'Marie Reine',
+    'Ericantoine': 'Eric Antoine',
+    'Hary J.Marc': 'Hary Jean Marc',
+    'Danielle M. Jo': 'Danielle Marie Jo'
 }
 
 dates_t1 = {2002: '2002-06-09',
