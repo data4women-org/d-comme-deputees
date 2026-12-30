@@ -267,64 +267,6 @@ dates_t1 = {2002: '2002-06-09',
             2024: '2024-06-25'
            }
 
-
-ordre = [
-    'scrutin_annee',
-    'departement_code',
-    'departement_lbl',
-    'circonscription_code',
-    'circonscription_lbl',
-    'depot_num',
-    'panneau_num',
-    
-    'candidat_id',
-    'candidat_nom',
-    'candidat_prenom',
-    'candidat_sexe',
-    'candidat_date_naissance',
-    'candidat_age',
-    'candidat_profession',
-    'candidat_sortant',
-    'nuance_code',
-    'nuance_lbl',
-    
-    'remplacant_id',
-    'remplacant_nom',
-    'remplacant_prenom',
-    'remplacant_sexe',
-    'remplacant_date_naissance',
-    'remplacant_age',
-    'remplacant_sortant',
-    
-    'nb_inscrits',
-    'nb_votants',
-    
-    'nb_exprimes',
-    'pct_exprimes_inscrits',
-    'pct_exprimes_votants',
-    'pct_votants_inscrits',
-    
-    'nb_abstentions',
-    'pct_abstentions_inscrits',
-    
-    'nb_blancs',
-    'pct_blancs_inscrits',
-    'pct_blancs_votants',
-    
-    'nb_nuls',
-    'pct_nuls_inscrits',
-    'pct_nuls_votants',
-    
-    'nb_blancsnuls',
-    'pct_blancsnuls_inscrits',
-    'pct_blancsnuls_votants',
-    
-    'nb_voix',
-    'pct_voix_exprimes',
-    'pct_voix_inscrits',
-    'candidat_elu'
-]
-
 ordre_t1 = [
     'scrutin_annee',
     'departement_code',
@@ -452,6 +394,135 @@ ordre_t2 = [
     'candidat_elu'
 ]
 
+scrutin_col_to_rename = {
+'scrutin_annee_t1':	'scrutin_annee',
+'departement_code_t1':	'departement_code',
+'departement_lbl_t1':	'departement_lbl',
+'circonscription_code_t1':	'circonscription_code',
+'circonscription_lbl_t1':	'circonscription_lbl',
+'depot_num_t1':	'depot_num',
+'panneau_num_t1':	'panneau_num',
+	
+'candidat_id_t1':	'candidat_id',
+'candidat_nom_t1':	'candidat_nom',
+'candidat_prenom_t1':	'candidat_prenom',
+'candidat_sexe_t1':	'candidat_sexe',
+'candidat_date_naissance_t1':	'candidat_date_naissance',
+'candidat_age_t1':	'candidat_age',
+'candidat_profession_t1':	'candidat_profession',
+'candidat_profession_niv1_code_t1':	'candidat_profession_niv1_code',
+'candidat_profession_niv1_lbl_t1':	'candidat_profession_niv1_lbl',
+'candidat_profession_niv2_code_t1':	'candidat_profession_niv2_code',
+'candidat_profession_niv2_lbl_t1':	'candidat_profession_niv2_lbl',
+'candidat_profession_niv3_code_t1':	'candidat_profession_niv3_code',
+'candidat_profession_niv3_lbl_t1':	'candidat_profession_niv3_lbl',
+'candidat_sortant_t1':	'candidat_sortant',
+	
+'remplacant_id_t1':	'remplacant_id',
+'remplacant_nom_t1':	'remplacant_nom',
+'remplacant_prenom_t1':	'remplacant_prenom',
+'remplacant_sexe_t1':	'remplacant_sexe',
+'remplacant_date_naissance_t1':	'remplacant_date_naissance',
+'remplacant_age_t1':	'remplacant_age',
+'remplacant_sortant_t1':	'remplacant_sortant',
+'candidat_qualifie':	'candidat_qualifie_t1'
+
+}
+
+ordre_scrutin = [
+    'scrutin_annee',
+    'departement_code',
+    'departement_lbl',
+    'circonscription_code',
+    'circonscription_lbl',
+    'depot_num',
+    'panneau_num',
+    
+    'candidat_id',
+    'candidat_nom',
+    'candidat_prenom',
+    'candidat_sexe',
+    'candidat_date_naissance',
+    'candidat_age',
+    'candidat_profession',
+    'candidat_profession_niv1_code',
+    'candidat_profession_niv1_lbl',
+    'candidat_profession_niv2_code',
+    'candidat_profession_niv2_lbl',
+    'candidat_profession_niv3_code',
+    'candidat_profession_niv3_lbl',
+    'candidat_sortant',
+    'nuance_code_t1',
+    'nuance_lbl_t1',
+    'nuance_code_t2',
+    'nuance_lbl_t2',
+    
+    'remplacant_id',
+    'remplacant_nom',
+    'remplacant_prenom',
+    'remplacant_sexe',
+    'remplacant_date_naissance',
+    'remplacant_age',
+    'remplacant_sortant',
+    
+    'nb_inscrits_t1',
+    'nb_votants_t1',
+    
+    'nb_exprimes_t1',
+    'pct_exprimes_inscrits_t1',
+    'pct_exprimes_votants_t1',
+    'pct_votants_inscrits_t1',
+    
+    'nb_abstentions_t1',
+    'pct_abstentions_inscrits_t1',
+    
+    'nb_blancs_t1',
+    'pct_blancs_inscrits_t1',
+    'pct_blancs_votants_t1',
+    
+    'nb_nuls_t1',
+    'pct_nuls_inscrits_t1',
+    'pct_nuls_votants_t1',
+    
+    'nb_blancsnuls_t1',
+    'pct_blancsnuls_inscrits_t1',
+    'pct_blancsnuls_votants_t1',
+    
+    'nb_voix_t1',
+    'pct_voix_exprimes_t1',
+    'pct_voix_inscrits_t1',
+    'candidat_elu_t1',
+    'candidat_qualifie_t1',
+    
+    'nb_inscrits_t2',
+    'nb_votants_t2',
+    
+    'nb_exprimes_t2',
+    'pct_exprimes_inscrits_t2',
+    'pct_exprimes_votants_t2',
+    'pct_votants_inscrits_t2',
+    
+    'nb_abstentions_t2',
+    'pct_abstentions_inscrits_t2',
+    
+    'nb_blancs_t2',
+    'pct_blancs_inscrits_t2',
+    'pct_blancs_votants_t2',
+    
+    'nb_nuls_t2',
+    'pct_nuls_inscrits_t2',
+    'pct_nuls_votants_t2',
+    
+    'nb_blancsnuls_t2',
+    'pct_blancsnuls_inscrits_t2',
+    'pct_blancsnuls_votants_t2',
+    
+    'nb_voix_t2',
+    'pct_voix_exprimes_t2',
+    'pct_voix_inscrits_t2',
+    'candidat_elu_t2'
+]
+
 COLONNES_TEXTE = ["candidat_num", "candidat_nom", "scrutin", "circonscription_lbl",
                   "departement_lbl", "departement_code", "nuance_orig", "devise",
                   "emprunt_banque_preteur_lbl", "devolution", "ft", "rfe", "decision"]
@@ -469,8 +540,10 @@ ordre_campagne = [
     'candidat_sexe',
     'nom',
     'scrutin',
-    'nuance_code',
-    'nuance_lbl',
+    'nuance_code_t1',
+    'nuance_lbl_t1',
+    'nuance_code_t2',
+    'nuance_lbl_t2',
     'declare_dep_total',
     'declare_dep_materiel',
     'declare_dep_fourn_march',
