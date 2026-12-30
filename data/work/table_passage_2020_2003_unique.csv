@@ -1,0 +1,487 @@
+PCS 2020;Libellé PCS 2020;PCS 2003;Libellé PCS 2003
+10A1;Exploitants agricoles en grandes cultures;111a;Agriculteurs sur petite exploitation de céréales-grandes cultures
+10A1;Exploitants agricoles en grandes cultures;121a;Agriculteurs sur moyenne exploitation de céréales-grandes cultures
+10A1;Exploitants agricoles en grandes cultures;131a;Agriculteurs sur grande exploitation de céréales-grandes cultures
+10A2;Maraîchers, horticulteurs et pépiniéristes;111b;Maraîchers, horticulteurs sur petite exploitation
+10A2;Maraîchers, horticulteurs et pépiniéristes;121b;Maraîchers, horticulteurs sur moyenne exploitation
+10A2;Maraîchers, horticulteurs et pépiniéristes;131b;Maraîchers, horticulteurs, sur grande exploitation
+10A3;Viticulteurs, arboriculteurs;111c;Viticulteurs, arboriculteurs fruitiers, sur petite exploitation
+10A3;Viticulteurs, arboriculteurs;121c;Viticulteurs, arboriculteurs fruitiers, sur moyenne exploitation
+10A3;Viticulteurs, arboriculteurs;131c;Viticulteurs, arboriculteurs fruitiers, sur grande exploitation
+10A4;Éleveurs de bovins;111d;Eleveurs d'herbivores, sur petite exploitation
+10A4;Éleveurs de bovins;121d;Eleveurs d'herbivores sur moyenne exploitation
+10A4;Éleveurs de bovins;131d;Eleveurs d'herbivores, sur grande exploitation
+10A6;Éleveurs de volailles et de porcs;111e;Eleveurs de granivores et éleveurs mixtes, sur petite exploitation
+10A6;Éleveurs de volailles et de porcs;121e;Eleveurs de granivores et éleveurs mixtes, sur moyenne exploitation
+10A6;Éleveurs de volailles et de porcs;131e;Eleveurs de granivores et éleveurs mixtes, sur grande exploitation
+10A7;Autres exploitants agricoles;111f;Agriculteurs sur petite exploitation sans orientation dominante
+10A7;Autres exploitants agricoles;121f;Agriculteurs sur moyenne exploitation sans orientation dominante
+10A7;Autres exploitants agricoles;131f;Agriculteurs sur grande exploitation sans orientation dominante
+10B1;Entrepreneurs de travaux agricoles, ruraux et forestiers;122a;Entrepreneurs de travaux agricoles à façon, de 0 à 9 salariés
+10B1;Entrepreneurs de travaux agricoles, ruraux et forestiers;122b;Exploitants forestiers indépendants, de 0 à 9 salariés
+10C1;Entrepreneurs de la pêche et de l’aquaculture;122c;Patrons pêcheurs et aquaculteurs, de 0 à 9 salariés
+21A1;Entrepreneurs en parcs et jardins, paysagistes;211j;Entrepreneurs en parcs et jardins, paysagistes
+21A1;Entrepreneurs en parcs et jardins, paysagistes;219a;Aides familiaux non salariés ou associés d'artisans, effectuant un travail administratif ou commercial
+21B1;Artisans maçons;211a;Artisans maçons
+21B2;Artisans charpentiers, couvreurs;211b;Artisans menuisiers du bâtiment, charpentiers en bois
+21B2;Artisans charpentiers, couvreurs;211c;Artisans couvreurs
+21B2;Artisans charpentiers, couvreurs;211g;Artisans serruriers, métalliers
+21B4;Artisans plombiers, chauffagistes;211d;Artisans plombiers, chauffagistes
+21B4;Artisans plombiers, chauffagistes;216c;Artisans réparateurs divers
+21B5;Artisans électriciens du bâtiment;211e;Artisans électriciens du bâtiment
+21B6;Artisans de la peinture et des finitions du bâtiment;211f;Artisans de la peinture et des finitions du bâtiment
+21B7;Artisans tout corps de métier du bâtiment et artisans des travaux publics;211h;Artisans en terrassement, travaux publics
+21C1;Garagistes et autres artisans réparateurs;212a;Artisans mécaniciens en machines agricoles
+21C1;Garagistes et autres artisans réparateurs;216a;Artisans mécaniciens réparateurs d'automobiles
+21C1;Garagistes et autres artisans réparateurs;216b;Artisans tôliers-carrossiers d'automobiles
+21C2;Artisans du travail des métaux et du bois;212b;Artisans chaudronniers
+21C2;Artisans du travail des métaux et du bois;212c;Artisans en mécanique générale, fabrication et travail des métaux (hors horlogerie et matériel de précision)
+21C2;Artisans du travail des métaux et du bois;212d;Artisans divers de fabrication de machines
+21C2;Artisans du travail des métaux et du bois;214a;Artisans de l'ameublement
+21C2;Artisans du travail des métaux et du bois;214b;Artisans du travail mécanique du bois
+21C2;Artisans du travail des métaux et du bois;214d;Artisans de fabrication en matériaux de construction (hors artisanat d'art)
+21C3;Artisans de la couture et des autres fabrications;213a;Artisans de l'habillement, du textile et du cuir
+21C3;Artisans de la couture et des autres fabrications;214c;Artisans du papier, de l'imprimerie et de la reproduction
+21C3;Artisans de la couture et des autres fabrications;214f;Autres artisans de fabrication (y.c. horlogers, matériel de précision)
+21C4;Artisans d’art;214e;Artisans d'art
+21D1;Artisans bouchers, charcutiers;215b;Artisans bouchers, de 0 à 9 salariés
+21D1;Artisans bouchers, charcutiers;215c;Artisans charcutiers, de 0 à 9 salariés
+21D1;Artisans bouchers, charcutiers;215d;Autres artisans de l'alimentation, de 0 à 9 salariés
+21D1;Artisans bouchers, charcutiers;222a;Petits et moyens détaillants en alimentation spécialisée, de 0 à 9 salariés
+21D2;Artisans boulangers, pâtissiers;215a;Artisans boulangers, pâtissiers, de 0 à 9 salariés
+21E1;Conducteurs de taxis, d'ambulances et autres entrepreneurs du transport individuel;217a;Conducteurs de taxis, ambulanciers et autres artisans du transport, de 0 à 9 salariés
+21E1;Conducteurs de taxis, d'ambulances et autres entrepreneurs du transport individuel;218a;Transporteurs indépendants routiers et fluviaux, de 0 à 9 salariés
+21E2;Transporteurs indépendants (routiers, fluviaux, maritimes et aériens);217b;Artisans déménageurs, de 0 à 9 salariés
+21E3;Artisans coiffeurs;217c;Artisans coiffeurs, manucures, esthéticiens, de 0 à 9 salariés
+21E4;Esthéticiens et autres artisans des soins corporels;217e;Artisans des services divers, de 0 à 9 salariés
+21E4;Esthéticiens et autres artisans des soins corporels;227d;Autres indépendants divers prestataires de services, de 0 à 9 salariés
+21E5;Artisans du nettoyage, de la récupération et des services divers;217d;Artisans teinturiers, blanchisseurs, de 0 à 9 salariés
+22A1;Commerçants de produits alimentaires;222b;Petits et moyens détaillants en alimentation générale, de 0 à 9 salariés
+22B1;Commerçants de biens pour le foyer;223a;Détaillants en ameublement, décor, équipement du foyer, de 0 à 9 salariés
+22B1;Commerçants de biens pour le foyer;223b;Détaillants en droguerie, bazar, quincaillerie, bricolage, de 0 à 9 salariés
+22B1;Commerçants de biens pour le foyer;223e;Détaillants en produits de beauté, de luxe (hors biens culturels), de 0 à 9 salariés
+22B2;Commerçants de biens pour la personne;223c;Fleuristes, de 0 à 9 salariés
+22B2;Commerçants de biens pour la personne;223d;Détaillants en habillement et articles de sport, de 0 à 9 salariés
+22B2;Commerçants de biens pour la personne;223f;Détaillants en biens culturels (livres, disques, multimédia, objets d'art), de 0 à 9 salariés
+22B3;Buralistes, marchands de presse et autres commerçants d'articles divers;223g;Détaillants en tabac, presse et articles divers, de 0 à 9 salariés
+22B3;Buralistes, marchands de presse et autres commerçants d'articles divers;223h;Exploitants et gérants libres de station-service, de 0 à 9 salariés
+22C1;Exploitants de cafés, de restaurants;224a;Exploitants de petit restaurant, café-restaurant, de 0 à 2 salariés
+22C1;Exploitants de cafés, de restaurants;224b;Exploitants de petit café, débit de boisson, associé ou non à une autre activité hors restauration, de 0 à 2 salariés
+22C1;Exploitants de cafés, de restaurants;224d;Exploitants de café, restaurant, hôtel, de 3 à 9 salariés
+22C2;Exploitants d’hôtels et d’autres hébergements;224c;Exploitants de petit hôtel, hôtel-restaurant, de 0 à 2 salariés
+22D1;Agents généraux et courtiers d’assurance;226a;Agents généraux et courtiers d'assurance indépendants, de 0 à 9 salariés
+22D2;Gérants d'agences immobilières;226c;Agents immobiliers indépendants, de 0 à 9 salariés
+22D4;Intermédiaires du commerce;221a;Petits et moyens grossistes en alimentation, de 0 à 9 salariés
+22D4;Intermédiaires du commerce;221b;Petits et moyens grossistes en produits non alimentaires, de 0 à 9 salariés
+22D4;Intermédiaires du commerce;225a;Intermédiaires indépendants du commerce, de 0 à 9 salariés
+22D5;Gestionnaires d’autres établissements de service;226b;Agents de voyage et auxiliaires de transports indépendants, de 0 à 9 salariés
+22D5;Gestionnaires d’autres établissements de service;227a;Indépendants gestionnaires de spectacle ou de service récréatif, de 0 à 9 salariés
+22D5;Gestionnaires d’autres établissements de service;227b;Indépendants gestionnaires d'établissements privés (enseignement, santé, social), de 0 à 9 salariés
+22D5;Gestionnaires d’autres établissements de service;227c;Astrologues, professionnels de la parapsychologie, guérisseurs, de 0 à 9 salariés
+23A1;Chefs d’entreprise de 50 personnes et plus;231a;Chefs de grande entreprise de 500 salariés et plus
+23A1;Chefs d’entreprise de 50 personnes et plus;232a;Chefs de moyenne entreprise, de 50 à 499 salariés
+23B1;Chefs d’entreprise du BTP, de 11 à 49 personnes;233a;Chefs d'entreprise du bâtiment et des travaux publics, de 10 à 49 salariés
+23B2;Chefs d’entreprise de l’agriculture, de l’industrie et des transports, de 11 à 49 personnes;233b;Chefs d'entreprise de l'industrie ou des transports, de 10 à 49 salariés
+23B3;Chefs d’entreprise du commerce, de 11 à 49 personnes;233c;Chefs d'entreprise commerciale, de 10 à 49 salariés
+23B4;Chefs d’entreprise de services, de 11 à 49 personnes;233d;Chefs d'entreprise de services, de 10 à 49 salariés
+31A1;Médecins libéraux spécialistes;311a;Médecins libéraux spécialistes
+31A1;Médecins libéraux spécialistes;313a;Aides familiaux non salariés de professions libérales effectuant un travail administratif
+31A2;Médecins libéraux généralistes;311b;Médecins libéraux généralistes
+31A3;Chirurgiens-dentistes;311c;Chirurgiens dentistes (libéraux ou salariés)
+31A4;Psychologues, psychanalystes, psychothérapeutes (non médecins);311d;Psychologues, psychanalystes, psychothérapeutes (non médecins)
+31A5;Vétérinaires;311e;Vétérinaires (libéraux ou salariés)
+31A6;Pharmaciens libéraux;311f;Pharmaciens libéraux
+31B1;Avocats;312a;Avocats
+31B2;Notaires;312b;Notaires
+31B3;Experts comptables, comptables agréés libéraux;312c;Experts comptables, comptables agréés, libéraux
+31B4;Experts libéraux des services administratifs et financiers;312d;Conseils et experts libéraux en études économiques, organisation et recrutement, gestion et fiscalité
+31B5;Experts libéraux en études techniques;312e;Ingénieurs conseils libéraux en études techniques
+31B5;Experts libéraux en études techniques;479b;Experts salariés ou indépendants de niveau technicien, techniciens divers
+31B6;Architectes libéraux;312f;Architectes libéraux
+31B7;Autres professions libérales judiciaires et techniques;312g;Géomètres-experts, huissiers de justice, officiers ministériels, professions libérales diverses
+33A1;Cadres de direction de la fonction publique;331a;Personnels de direction de la fonction publique (Etat, collectivités locales, hôpitaux)
+33A1;Cadres de direction de la fonction publique;332a;Ingénieurs de l'Etat (y.c. ingénieurs militaires) et assimilés
+33A1;Cadres de direction de la fonction publique;332b;Ingénieurs des collectivités locales et des hôpitaux
+33A1;Cadres de direction de la fonction publique;333b;Inspecteurs et autres personnels de catégorie A des Impôts, du Trésor et des Douanes
+33A1;Cadres de direction de la fonction publique;333c;Cadres de la Poste
+33A1;Cadres de direction de la fonction publique;333d;Cadres administratifs de France Télécom (statut public)
+33A1;Cadres de direction de la fonction publique;333e;Autres personnels administratifs de catégorie A de l'Etat (hors Enseignement, Patrimoine, Impôts, Trésor, Douanes)
+33A1;Cadres de direction de la fonction publique;333f;Personnels administratifs de catégorie A des collectivités locales et hôpitaux publics (hors Enseignement, Patrimoine)
+33A1;Cadres de direction de la fonction publique;334a;Officiers des Armées et de la Gendarmerie (sauf officiers généraux)
+33A1;Cadres de direction de la fonction publique;341b;Chefs d'établissement de l'enseignement secondaire et inspecteurs
+33A2;Magistrats;333a;Magistrats
+33B1;Ingénieurs et cadres techniques de la fonction publique;451d;Ingénieurs du contrôle de la navigation aérienne
+33C2;Cadres administratifs des collectivités territoriales et des hôpitaux publics;451f;Personnels administratifs de catégorie B des collectivités locales et des hôpitaux (hors Enseignement, Patrimoine)
+33E1;Responsables politiques et syndicaux;335a;Personnes exerçant un mandat politique ou syndical
+34A1;Enseignants titulaires du secondaire général et technologique;341a;Professeurs agrégés et certifiés de l'enseignement secondaire
+34A3;Psychologues et conseillers de l'orientation scolaire et professionnelle;343a;Psychologues spécialistes de l'orientation scolaire et professionnelle
+34B1;Enseignants du supérieur;342a;Enseignants de l'enseignement supérieur
+34B2;Chercheurs de la recherche publique;342e;Chercheurs de la recherche publique
+34C1;Médecins salariés hospitaliers;344a;Médecins hospitaliers sans activité libérale
+34C2;Médecins salariés non hospitaliers;344b;Médecins salariés non hospitaliers
+34C3;Internes en médecine, odontologie et pharmacie;344c;Internes en médecine, odontologie et pharmacie
+34C4;Pharmaciens salariés;344d;Pharmaciens salariés
+35A1;Documentalistes, bibliothécaires de la fonction publique et autres cadres du patrimoine;351a;Bibliothécaires, archivistes, conservateurs et autres cadres du patrimoine (fonction publique)
+35B1;Journalistes et professions assimilées;352a;Journalistes (y. c. rédacteurs en chef)
+35B2;Auteurs littéraires, scénaristes, dialoguistes;352b;Auteurs littéraires, scénaristes, dialoguistes
+35C1;Cadres de la presse, de l'édition, responsables de la production et de la programmation audiovisuelle et des spectacles;353a;Directeurs de journaux, administrateurs de presse, directeurs d'éditions (littéraire, musicale, audiovisuelle et multimédia)
+35C1;Cadres de la presse, de l'édition, responsables de la production et de la programmation audiovisuelle et des spectacles;353b;Directeurs, responsables de programmation et de production de l'audiovisuel et des spectacles
+35C2;Cadres artistiques et technico-artistiques des arts graphiques, du design, de la réalisation audiovisuelle et des spectacles;353c;Cadres artistiques et technico-artistiques de la réalisation de l'audiovisuel et des spectacles
+35C2;Cadres artistiques et technico-artistiques des arts graphiques, du design, de la réalisation audiovisuelle et des spectacles;354a;Artistes plasticiens
+35C2;Cadres artistiques et technico-artistiques des arts graphiques, du design, de la réalisation audiovisuelle et des spectacles;465a;Concepteurs et assistants techniques des arts graphiques, de la mode et de la décoration (indépendants et salariés)
+35D2;Artistes de la musique et du chant;354b;Artistes professionnels de la musique et du chant
+35D3;Artistes du théâtre, de la danse et des spectacles divers;354c;Artistes dramatiques
+35D3;Artistes du théâtre, de la danse et des spectacles divers;354d;Artistes de la danse, du cirque et des spectacles divers
+35D4;Professeurs d'art (hors établissement scolaire) et directeurs d'établissements d'enseignement artistique;354g;Professeurs d'art (hors établissements scolaires)
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);371a;Cadres d'état-major administratifs, financiers, commerciaux des grandes entreprises
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);372a;Cadres chargés d'études économiques, financières, commerciales
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);372b;Cadres de l'organisation ou du contrôle des services administratifs et financiers
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);372c;Cadres spécialistes des ressources humaines et du recrutement
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);372d;Cadres spécialistes de la formation
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);372e;Juristes
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);372f;Cadres de la documentation, de l'archivage (hors fonction publique)
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);373a;Cadres des services financiers ou comptables des grandes entreprises
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);373b;Cadres des autres services administratifs des grandes entreprises
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);373c;Cadres des services financiers ou comptables des petites et moyennes entreprises
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);373d;Cadres des autres services administratifs des petites et moyennes entreprises
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);374b;Chefs de produits, acheteurs du commerce et autres cadres de la mercatique
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);374c;Cadres commerciaux des grandes entreprises (hors commerce de détail)
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);374d;Cadres commerciaux des petites et moyennes entreprises (hors commerce de détail)
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);375a;Cadres de la publicité
+37A1;Cadres dirigeants des entreprises (fonctions administratives, financières et commerciales);375b;Cadres des relations publiques et de la communication
+37B1;Chargés d’études socio-économiques et experts du traitement des données;388a;Ingénieurs et cadres d'étude, recherche et développement en informatique
+37B4;Cadres spécialistes de la formation et de la documentation;423b;Formateurs et animateurs de formation continue
+37B5;Juristes;376e;Cadres des services techniques des assurances
+37D1;Directeurs de magasins et cadres de l’exploitation du commerce de détail;374a;Cadres de l'exploitation des magasins de vente du commerce de détail
+37D2;Acheteurs du commerce;387a;Ingénieurs et cadres des achats et approvisionnements industriels
+37E1;Directeurs d'agences de la banque et des assurances;376d;Chefs d'établissements et responsables de l'exploitation bancaire
+37E2;Cadres commerciaux de la banque et des assurances;376b;Cadres des opérations bancaires
+37E2;Cadres commerciaux de la banque et des assurances;376c;Cadres commerciaux de la banque
+37E3;Cadres techniques de la banque, des assurances et des organismes de sécurité sociale;376a;Cadres des marchés financiers
+37E3;Cadres techniques de la banque, des assurances et des organismes de sécurité sociale;376f;Cadres des services techniques des organismes de sécurité sociale et assimilés
+37E4;Cadres de l'immobilier;376g;Cadres de l'immobilier
+37F1;Cadres de l'hôtellerie et de la restauration;377a;Cadres de l'hôtellerie et de la restauration
+38A1;Cadres dirigeants techniques des entreprises;380a;Directeurs techniques des grandes entreprises
+38A1;Cadres dirigeants techniques des entreprises;381a;Ingénieurs et cadres d'étude et d'exploitation de l'agriculture, la pêche, les eaux et forêts
+38A1;Cadres dirigeants techniques des entreprises;382a;Ingénieurs et cadres d'étude du bâtiment et des travaux publics
+38A1;Cadres dirigeants techniques des entreprises;382c;Ingénieurs, cadres de chantier et conducteurs de travaux (cadres) du bâtiment et des travaux publics
+38A1;Cadres dirigeants techniques des entreprises;382d;Ingénieurs et cadres technico-commerciaux en bâtiment, travaux publics
+38A1;Cadres dirigeants techniques des entreprises;383a;Ingénieurs et cadres d'étude, recherche et développement en électricité, électronique
+38A1;Cadres dirigeants techniques des entreprises;383b;Ingénieurs et cadres de fabrication en matériel électrique, électronique
+38A1;Cadres dirigeants techniques des entreprises;383c;Ingénieurs et cadres technico-commerciaux en matériel électrique ou électronique professionnel
+38A1;Cadres dirigeants techniques des entreprises;384a;Ingénieurs et cadres d'étude, recherche et développement en mécanique et travail des métaux
+38A1;Cadres dirigeants techniques des entreprises;384b;Ingénieurs et cadres de fabrication en mécanique et travail des métaux
+38A1;Cadres dirigeants techniques des entreprises;384c;Ingénieurs et cadres technico-commerciaux en matériel mécanique professionnel
+38A1;Cadres dirigeants techniques des entreprises;385a;Ingénieurs et cadres d'étude, recherche et développement des industries de transformation (agroalimentaire, chimie, métallurgie, matériaux lourds)
+38A1;Cadres dirigeants techniques des entreprises;385b;Ingénieurs et cadres de fabrication des industries de transformation (agroalimentaire, chimie, métallurgie, matériaux lourds)
+38A1;Cadres dirigeants techniques des entreprises;385c;Ingénieurs et cadres technico-commerciaux des industries de transformations (biens intermédiaires)
+38A1;Cadres dirigeants techniques des entreprises;386a;Ingénieurs et cadres d'étude, recherche et développement des autres industries (imprimerie, matériaux souples, ameublement et bois, énergie, eau)
+38A1;Cadres dirigeants techniques des entreprises;386d;Ingénieurs et cadres de la production et de la distribution d'énergie, eau
+38A1;Cadres dirigeants techniques des entreprises;386e;Ingénieurs et cadres de fabrication des autres industries (imprimerie, matériaux souples, ameublement et bois)
+38A1;Cadres dirigeants techniques des entreprises;387b;Ingénieurs et cadres de la logistique, du planning et de l'ordonnancement
+38A1;Cadres dirigeants techniques des entreprises;387c;Ingénieurs et cadres des méthodes de production
+38A1;Cadres dirigeants techniques des entreprises;387d;Ingénieurs et cadres du contrôle-qualité
+38A1;Cadres dirigeants techniques des entreprises;387e;Ingénieurs et cadres de la maintenance, de l'entretien et des travaux neufs
+38A1;Cadres dirigeants techniques des entreprises;387f;Ingénieurs et cadres techniques de l'environnement
+38A1;Cadres dirigeants techniques des entreprises;388b;Ingénieurs et cadres d'administration, maintenance, support et services aux utilisateurs en informatique
+38A1;Cadres dirigeants techniques des entreprises;388c;Chefs de projets informatiques, responsables informatiques
+38A1;Cadres dirigeants techniques des entreprises;388d;Ingénieurs et cadres technico-commerciaux en informatique et télécommunications
+38A1;Cadres dirigeants techniques des entreprises;388e;Ingénieurs et cadres spécialistes des télécommunications
+38A1;Cadres dirigeants techniques des entreprises;389a;Ingénieurs et cadres techniques de l'exploitation des transports
+38C2;Architectes salariés;382b;Architectes salariés
+38E2;Officiers et cadres navigants de l’aviation civile et de la marine marchande;389b;Officiers et cadres navigants techniques et commerciaux de l'aviation civile
+38E2;Officiers et cadres navigants de l’aviation civile et de la marine marchande;389c;Officiers et cadres navigants techniques de la marine marchande
+38E2;Officiers et cadres navigants de l’aviation civile et de la marine marchande;480b;Maîtres d'équipage de la marine marchande et de la pêche
+42A1;Enseignants titulaires du primaire;421a;Instituteurs
+42A1;Enseignants titulaires du primaire;421b;Professeurs des écoles
+42A2;Enseignants titulaires du secondaire professionnel;422a;Professeurs d'enseignement général des collèges
+42A2;Enseignants titulaires du secondaire professionnel;422b;Professeurs de lycée professionnel
+42A3;Enseignants non titulaires du primaire et du secondaire;422c;Maîtres auxiliaires et professeurs contractuels de l'enseignement secondaire
+42B1;Conseillers principaux d'éducation;422d;Conseillers principaux d'éducation
+42B2;Surveillants scolaires et assistants d’éducation;422e;Surveillants et aides-éducateurs des établissements d'enseignement
+42C1;Moniteurs d'écoles de conduite;423a;Moniteurs d'école de conduite
+42C2;Formateurs, bibliothécaires et documentalistes (non cadres);425a;Sous-bibliothécaires, cadres intermédiaires du patrimoine
+42C3;Éducateurs sportifs, sportifs professionnels;424a;Moniteurs et éducateurs sportifs, sportifs professionnels
+43A1;Cadres de santé;431a;Cadres infirmiers et assimilés
+43A2;Sages-femmes;431e;Sages-femmes (libérales ou salariées)
+43A3;Infirmiers libéraux;431g;Infirmiers libéraux
+43A4;Infirmiers spécialisés salariés;431c;Puéricultrices
+43A4;Infirmiers spécialisés salariés;431d;Infirmiers spécialisés (autres qu'infirmiers psychiatriques et puéricultrices)
+43A5;Infirmiers en soins généraux salariés;431b;Infirmiers psychiatriques
+43A5;Infirmiers en soins généraux salariés;431f;Infirmiers en soins généraux, salariés
+43B1;Masseurs-kinésithérapeutes rééducateurs;432a;Masseurs-kinésithérapeutes rééducateurs, libéraux
+43B1;Masseurs-kinésithérapeutes rééducateurs;432b;Masseurs-kinésithérapeutes rééducateurs, salariés
+43B2;Spécialistes de la rééducation de la motricité, du langage et de la vue;432c;Autres spécialistes de la rééducation, libéraux
+43B2;Spécialistes de la rééducation de la motricité, du langage et de la vue;432d;Autres spécialistes de la rééducation, salariés
+43C1;Techniciens médicaux;433a;Techniciens médicaux
+43C2;Opticiens, prothésistes et autres spécialistes de l'appareillage médical;433b;Opticiens lunetiers et audioprothésistes (indépendants et salariés)
+43C2;Opticiens, prothésistes et autres spécialistes de l'appareillage médical;433c;Autres spécialistes de l'appareillage médical (indépendants et salariés)
+43C3;Préparateurs en pharmacie;433d;Préparateurs en pharmacie
+43D1;Directeurs et cadres du travail social et de l'animation socio-culturelle;434a;Cadres de l'intervention socio-éducative
+43D1;Directeurs et cadres du travail social et de l'animation socio-culturelle;435a;Directeurs de centres socioculturels et de loisirs
+43D2;Assistants de service social, conseillers en économie sociale et familiale;434b;Assistants de service social
+43D2;Assistants de service social, conseillers en économie sociale et familiale;434c;Conseillers en économie sociale familiale
+43D3;Éducateurs spécialisés;434d;Educateurs spécialisés
+43D4;Moniteurs éducateurs;434e;Moniteurs éducateurs
+43D5;Éducateurs techniques spécialisés, moniteurs d’ateliers;434f;Educateurs techniques spécialisés, moniteurs d'atelier
+43D6;Éducateurs de jeunes enfants;434g;Educateurs de jeunes enfants
+43D7;Animateurs socio-culturels et de loisirs;435b;Animateurs socioculturels et de loisirs
+44A1;Ministres du culte et religieux consacrés;441a;Clergé séculier
+44A1;Ministres du culte et religieux consacrés;441b;Clergé régulier
+45A1;Personnels intermédiaires administratifs de l'État;451a;Professions intermédiaires de la Poste
+45A1;Personnels intermédiaires administratifs de l'État;451b;Professions intermédiaires administratives de France Télécom (statut public)
+45A1;Personnels intermédiaires administratifs de l'État;451c;Contrôleurs des Impôts, du Trésor, des Douanes et assimilés
+45A1;Personnels intermédiaires administratifs de l'État;451e;Autres personnels administratifs de catégorie B de l'Etat (hors Enseignement, Patrimoine, Impôts, Trésor, Douanes)
+45A2;Personnels intermédiaires administratifs des collectivités territoriales et des hôpitaux publics;533a;Pompiers (y.c. pompiers militaires)
+45B1;Personnels de commandement de la Police nationale et de l’administration pénitentiaire;452a;Inspecteurs et officiers de police
+45B2;Sous-officiers supérieurs des Armées et de la Gendarmerie;452b;Adjudants-chefs, adjudants et sous-officiers de rang supérieur de l'Armée et de la Gendarmerie
+46A1;Assistants, secrétaires de direction (non cadres);461a;Personnel de secrétariat de niveau supérieur, secrétaires de direction (non cadres)
+46A2;Maîtrise et techniciens des services comptables et du traitement des données;461d;Maîtrise et techniciens des services financiers ou comptables
+46A3;Maîtrise et techniciens des services juridiques et du personnel;461e;Maîtrise et techniciens administratifs des services juridiques ou du personnel
+46A4;Maîtrise et techniciens des autres services administratifs;461f;Maîtrise et techniciens administratifs des autres services administratifs
+46B1;Responsables (non cadres) de magasins;462a;Chefs de petites surfaces de vente (salariés ou mandataires)
+46B2;Responsables (non cadres) d'un secteur ou d'un rayon dans un commerce de détail;462b;Maîtrise de l'exploitation des magasins de vente
+46B2;Responsables (non cadres) d'un secteur ou d'un rayon dans un commerce de détail;552a;Caissiers de magasin
+46B3;Acheteurs (non cadres) et responsables des achats;462c;Acheteurs non classés cadres, aides-acheteurs
+46B4;Responsables (non cadres) du marketing et de l’animation commerciale des magasins;462d;Animateurs commerciaux des magasins de vente, marchandiseurs (non cadres)
+46B5;Autres professions intermédiaires des services commerciaux;462e;Autres professions intermédiaires commerciales (sauf techniciens des forces de vente)
+46B5;Autres professions intermédiaires des services commerciaux;463a;Techniciens commerciaux et technico-commerciaux, représentants en informatique
+46B5;Autres professions intermédiaires des services commerciaux;463b;Techniciens commerciaux et technico-commerciaux, représentants en biens d'équipement, en biens intermédiaires, commerce interindustriel (hors informatique)
+46B5;Autres professions intermédiaires des services commerciaux;463c;Techniciens commerciaux et technico-commerciaux, représentants en biens de consommation auprès d'entreprises
+46B5;Autres professions intermédiaires des services commerciaux;463d;Techniciens commerciaux et technico-commerciaux, représentants en services auprès d'entreprises ou de professionnels (hors banque, assurance, informatique)
+46C3;Représentants, technico-commerciaux auprès des particuliers;463e;Techniciens commerciaux et technico-commerciaux, représentants auprès de particuliers (hors banque, assurance, informatique)
+46D1;Chargés de clientèle de la banque et des assurances;467a;Chargés de clientèle bancaire
+46D1;Chargés de clientèle de la banque et des assurances;467c;Professions intermédiaires techniques et commerciales des assurances
+46D2;Techniciens de la banque, des assurances et des organismes de sécurité sociale;467b;Techniciens des opérations bancaires
+46D2;Techniciens de la banque, des assurances et des organismes de sécurité sociale;467d;Professions intermédiaires techniques des organismes de sécurité sociale
+46E1;Assistants de la communication, de la publicité et des relations publiques;464a;Assistants de la publicité, des relations publiques (indépendants ou salariés)
+46E1;Assistants de la communication, de la publicité et des relations publiques;464b;Interprètes, traducteurs (indépendants ou salariés)
+46E3;Photographes et assistants techniques de la réalisation des spectacles vivants et audiovisuels;465b;Assistants techniques de la réalisation des spectacles vivants et audiovisuels (indépendants ou salariés)
+46E3;Photographes et assistants techniques de la réalisation des spectacles vivants et audiovisuels;465c;Photographes (indépendants et salariés)
+46F1;Responsables (non cadres) des services administratifs et commerciaux des transports et du tourisme;466a;Responsables commerciaux et administratifs des transports de voyageurs et du tourisme (non cadres)
+46F1;Responsables (non cadres) des services administratifs et commerciaux des transports et du tourisme;466b;Responsables commerciaux et administratifs des transports de marchandises (non cadres)
+46F2;Responsables (non cadres) d'exploitation des transports;466c;Responsables d'exploitation des transports de voyageurs et de marchandises (non cadres)
+46G1;Responsables (non cadres) de la gestion et des services de l'hôtellerie-restauration;468a;Maîtrise de restauration : salle et service
+46G1;Responsables (non cadres) de la gestion et des services de l'hôtellerie-restauration;468b;Maîtrise de l'hébergement : hall et étages
+46G1;Responsables (non cadres) de la gestion et des services de l'hôtellerie-restauration;488b;Maîtrise de restauration  : gestion d'établissement
+47A1;Techniciens de l’agriculture, de l’aquaculture, des forêts et de la protection de l’environnement;471a;Techniciens d'étude et de conseil en agriculture, eaux et forêt
+47A1;Techniciens de l’agriculture, de l’aquaculture, des forêts et de la protection de l’environnement;471b;Techniciens d'exploitation et de contrôle de la production en agriculture, eaux et forêt
+47A1;Techniciens de l’agriculture, de l’aquaculture, des forêts et de la protection de l’environnement;477d;Techniciens de l'environnement et du traitement des pollutions
+47A1;Techniciens de l’agriculture, de l’aquaculture, des forêts et de la protection de l’environnement;533b;Agents techniques forestiers, gardes des espaces naturels
+47B1;Techniciens d’études du BTP;472a;Dessinateurs en bâtiment, travaux publics
+47B1;Techniciens d’études du BTP;472b;Géomètres, topographes
+47B1;Techniciens d’études du BTP;472c;Métreurs et techniciens divers du bâtiment et des travaux publics
+47B1;Techniciens d’études du BTP;472d;Techniciens des travaux publics de l'Etat et des collectivités locales
+47C1;Dessinateurs industriels;473a;Dessinateurs en électricité, électromécanique et électronique
+47C1;Dessinateurs industriels;474a;Dessinateurs en construction mécanique et travail des métaux
+47C2;Techniciens de recherche et développement de l’industrie;473b;Techniciens de recherche-développement et des méthodes de fabrication en électricité, électromécanique et électronique
+47C2;Techniciens de recherche et développement de l’industrie;474b;Techniciens de recherche-développement et des méthodes de fabrication en construction mécanique et travail des métaux
+47C2;Techniciens de recherche et développement de l’industrie;475a;Techniciens de recherche-développement et des méthodes de production des industries de transformation
+47C2;Techniciens de recherche et développement de l’industrie;476b;Techniciens de l'industrie des matériaux souples, de l'ameublement et du bois
+47C3;Techniciens de fabrication industrielle;473c;Techniciens de fabrication et de contrôle-qualité en électricité, électromécanique et électronique
+47C3;Techniciens de fabrication industrielle;474c;Techniciens de fabrication et de contrôle-qualité en construction mécanique et travail des métaux
+47C3;Techniciens de fabrication industrielle;475b;Techniciens de production et de contrôle-qualité des industries de transformation
+47C3;Techniciens de fabrication industrielle;476a;Assistants techniques, techniciens de l'imprimerie et de l'édition
+47D1;Techniciens de la logistique, de l'ordonnancement-planification et des méthodes de production;477a;Techniciens de la logistique, du planning et de l'ordonnancement
+47D3;Techniciens d’installation et de maintenance (hors informatique);477b;Techniciens d'installation et de maintenance des équipements industriels (électriques, électromécaniques, mécaniques, hors informatique)
+47D3;Techniciens d’installation et de maintenance (hors informatique);477c;Techniciens d'installation et de maintenance des équipements non industriels (hors informatique et télécommunications)
+47E1;Techniciens d’études, de recherche et développement informatique et de production des données;478a;Techniciens d'étude et de développement en informatique
+47E1;Techniciens d’études, de recherche et développement informatique et de production des données;478b;Techniciens de production, d'exploitation en informatique
+47E2;Techniciens d'exploitation informatique (réseaux, systèmes, sécurité et support);478c;Techniciens d'installation, de maintenance, support et services aux utilisateurs en informatique
+47E2;Techniciens d'exploitation informatique (réseaux, systèmes, sécurité et support);478d;Techniciens des télécommunications et de l'informatique des réseaux
+47F1;Techniciens des laboratoires de recherche publique et de l’enseignement;479a;Techniciens des laboratoires de recherche publique ou de l'enseignement
+48A1;Agents de maîtrise de l’agriculture, des travaux forestiers et de la pêche;480a;Contremaîtres et agents d'encadrement (non cadres) en agriculture, sylviculture
+48B1;Conducteurs de travaux (non cadres), chefs de chantier;481a;Conducteurs de travaux (non cadres)
+48B1;Conducteurs de travaux (non cadres), chefs de chantier;481b;Chefs de chantier (non cadres)
+48C1;Agents de maîtrise en fabrication industrielle;482a;Agents de maîtrise en fabrication de matériel électrique, électronique
+48C1;Agents de maîtrise en fabrication industrielle;483a;Agents de maîtrise en construction mécanique, travail des métaux
+48C1;Agents de maîtrise en fabrication industrielle;484a;Agents de maîtrise en fabrication : agroalimentaire, chimie, plasturgie, pharmacie.
+48C1;Agents de maîtrise en fabrication industrielle;484b;Agents de maîtrise en fabrication : métallurgie, matériaux lourds et autres industries de transformation
+48C1;Agents de maîtrise en fabrication industrielle;485b;Agents de maîtrise en fabrication des autres industries (imprimerie, matériaux souples, ameublement et bois)
+48C2;Agents de maîtrise et techniciens en production et distribution d'énergie et d'eau;485a;Agents de maîtrise et techniciens en production et distribution d'énergie, eau, chauffage
+48D1;Agents de maîtrise en installation et maintenance (hors informatique);486a;Agents de maîtrise en maintenance, installation en électricité, électromécanique et électronique
+48D1;Agents de maîtrise en installation et maintenance (hors informatique);486d;Agents de maîtrise en maintenance, installation en mécanique
+48D1;Agents de maîtrise en installation et maintenance (hors informatique);486e;Agents de maîtrise en entretien général, installation, travaux neufs (hors mécanique, électromécanique, électronique)
+48E1;Responsables (non cadres) d’entrepôt, de magasinage et de manutention;487a;Responsables d'entrepôt, de magasinage
+48E1;Responsables (non cadres) d’entrepôt, de magasinage et de manutention;487b;Responsables du tri, de l'emballage, de l'expédition et autres responsables de la manutention
+48F1;Chefs de cuisine et responsables de production en restauration;488a;Maîtrise de restauration  : cuisine/production
+52A1;Agents d'accueil et de guichet des administrations publiques;521a;Employés de la Poste
+52A1;Agents d'accueil et de guichet des administrations publiques;521b;Employés de France Télécom (statut public)
+52A1;Agents d'accueil et de guichet des administrations publiques;522a;Agents de constatation ou de recouvrement des Impôts, du Trésor, des Douanes
+52A1;Agents d'accueil et de guichet des administrations publiques;523a;Adjoints administratifs de la fonction publique (y.c. enseignement)
+52A1;Agents d'accueil et de guichet des administrations publiques;524a;Agents administratifs de la fonction publique (y.c. enseignement)
+52A1;Agents d'accueil et de guichet des administrations publiques;525b;Agents de service des autres établissements d'enseignement
+52A1;Agents d'accueil et de guichet des administrations publiques;525c;Agents de service de la fonction publique (sauf écoles, hôpitaux)
+52B1;Agents de service de nettoyage (État, collectivités territoriales);525a;Agents de service des établissements primaires
+52B2;Agents de service de surveillance et de restauration (État, collectivités territoriales);533c;Agents de surveillance du patrimoine et des administrations
+52B3;Agents de service des établissements de santé;525d;Agents de service hospitaliers (de la fonction publique ou du secteur privé)
+52C1;Aides-soignants;526a;Aides-soignants (de la fonction publique ou du secteur privé)
+52C2;Assistants de professions médicales et paramédicales;542a;Secrétaires
+52C2;Assistants de professions médicales et paramédicales;526b;Assistants dentaires, médicaux et vétérinaires, aides de techniciens médicaux
+52C3;Auxiliaires de puériculture;526c;Auxiliaires de puériculture
+52C5;Aides médico-psychologiques et professions assimilées;526d;Aides médico-psychologiques
+52C6;Ambulanciers;526e;Ambulanciers salariés (du secteur public ou du secteur privé)
+53A1;Personnels d’encadrement et d’application de la Police nationale;531a;Agents de police de l'Etat
+53A2;Agents des polices municipales;531b;Agents des polices municipales
+53A3;Personnels d’encadrement et d’application de l’administration pénitentiaire;531c;Surveillants de l'administration pénitentiaire
+53B1;Gendarmes;532a;Gendarmes (de grade inférieur à adjudant)
+53B2;Sous-officiers subalternes des Armées;532b;Sergents et sous-officiers de grade équivalent des Armées (sauf pompiers militaires)
+53B3;Militaires du rang;532c;Hommes du rang (sauf pompiers militaires)
+53D1;Agents de sécurité et surveillance privées;534a;Agents civils de sécurité et de surveillance
+53D1;Agents de sécurité et surveillance privées;534b;Convoyeurs de fonds, gardes du corps, enquêteurs privés et métiers assimilés (salariés)
+54A1;Hôtes d'accueil et standardistes;541a;Agents et hôtesses d'accueil et d'information (hors hôtellerie)
+54A1;Hôtes d'accueil et standardistes;541d;Standardistes, téléphonistes
+54A2;Secrétaires, employés de la bureautique;542b;Dactylos, sténodactylos (sans secrétariat), opérateurs de traitement de texte
+54A2;Secrétaires, employés de la bureautique;543d;Employés administratifs divers d'entreprises
+54A2;Secrétaires, employés de la bureautique;544a;Employés et opérateurs d'exploitation en informatique
+54A3;Employés des services comptables et financiers;543a;Employés des services comptables ou financiers
+54B1;Employés commerciaux de la banque et des assurances;545a;Employés administratifs des services techniques de la banque
+54B1;Employés commerciaux de la banque et des assurances;545b;Employés des services commerciaux de la banque
+54B1;Employés commerciaux de la banque et des assurances;545c;Employés des services techniques des assurances
+54B2;Employés techniques de la banque, des assurances et des organismes de sécurité sociale;545d;Employés des services techniques des organismes de sécurité sociale et assimilés
+54C1;Contrôleurs et agents d'accompagnement des transports et du tourisme;546a;Contrôleurs des transports (personnels roulants)
+54C1;Contrôleurs et agents d'accompagnement des transports et du tourisme;546d;Hôtesses de l'air et stewards
+54C1;Contrôleurs et agents d'accompagnement des transports et du tourisme;546e;Autres agents et hôtesses d'accompagnement (transports, tourisme)
+54C2;Employés des services commerciaux des transports de voyageurs et du tourisme;546b;Agents des services commerciaux des transports de voyageurs et du tourisme
+54C3;Employés administratifs d'exploitation des transports de marchandises et de la logistique;546c;Employés administratifs d'exploitation des transports de marchandises
+54D1;Employés administratifs des services commerciaux;556a;Vendeurs en gros de biens d'équipement, biens intermédiaires
+55A1;Vendeurs en produits alimentaires;554a;Vendeurs en alimentation
+55B1;Vendeurs de biens pour le foyer;554b;Vendeurs en ameublement, décor, équipement du foyer
+55B1;Vendeurs de biens pour le foyer;554c;Vendeurs en droguerie, bazar, quincaillerie, bricolage
+55B1;Vendeurs de biens pour le foyer;554f;Vendeurs en produits de beauté, de luxe (hors biens culturels) et optique
+55B2;Vendeurs en produits de beauté, culturels et de loisirs;554d;Vendeurs du commerce de fleurs
+55B2;Vendeurs en produits de beauté, culturels et de loisirs;554g;Vendeurs de biens culturels (livres, disques, multimédia, objets d'art)
+55B3;Vendeurs en habillement et articles de sport;554e;Vendeurs en habillement et articles de sport
+55B4;Autres vendeurs spécialisés (carburant, tabac, presse);554h;Vendeurs de tabac, presse et articles divers
+55B4;Autres vendeurs spécialisés (carburant, tabac, presse);554j;Pompistes et gérants de station-service (salariés ou mandataires)
+55C1;Vendeurs non spécialisés;551a;Employés de libre service du commerce et magasiniers
+55C1;Vendeurs non spécialisés;553a;Vendeurs non spécialisés
+55D2;Employés de libre-service du commerce;653a;Magasiniers qualifiés
+55E1;Télévendeurs, téléconseillers;555a;Vendeurs par correspondance, télévendeurs
+56A1;Serveurs;561a;Serveurs, commis de restaurant, garçons (bar, brasserie, café ou restaurant)
+56A2;Employés polyvalents de la restauration, aides de cuisine;561d;Aides de cuisine, apprentis de cuisine et employés polyvalents de la restauration
+56A3;Employés d'accueil et de réception de l'hôtellerie;561e;Employés de l'hôtellerie : réception et hall
+56A4;Employés d'étage, employés polyvalents de l'hôtellerie;561f;Employés d'étage et employés polyvalents de l'hôtellerie
+56B1;Coiffeurs;562b;Coiffeurs salariés
+56B2;Esthéticiens et autres employés des soins corporels;562a;Manucures, esthéticiens (salariés)
+56C1;Assistants familiaux, familles d'accueil;563a;Assistantes maternelles, gardiennes d'enfants, familles d'accueil
+56D1;Auxiliaires de vie sociale;563b;Aides à domicile, aides ménagères, travailleuses familiales
+56E1;Employés de maison et personnels de ménage chez des particuliers;563c;Employés de maison et personnels de ménage chez des particuliers
+56E2;Concierges et gardiens d'immeuble d'habitation;564a;Concierges, gardiens d'immeubles
+56F1;Autres employés des services aux particuliers;564b;Employés des services divers
+62A1;Conducteurs d’engins de chantier des travaux publics;621c;Conducteurs qualifiés d'engins de chantiers du bâtiment et des travaux publics
+62A1;Conducteurs d’engins de chantier des travaux publics;621f;Ouvriers qualifiés des travaux publics (salariés de l'Etat et des collectivités locales)
+62A2;Autres ouvriers qualifiés des travaux publics et des industries extractives;621a;Chefs d'équipe du gros oeuvre et des travaux publics
+62A2;Autres ouvriers qualifiés des travaux publics et des industries extractives;621b;Ouvriers qualifiés du travail du béton
+62A2;Autres ouvriers qualifiés des travaux publics et des industries extractives;621d;Ouvriers des travaux publics en installations électriques et de télécommunications
+62A2;Autres ouvriers qualifiés des travaux publics et des industries extractives;621e;Autres ouvriers qualifiés des travaux publics
+62A2;Autres ouvriers qualifiés des travaux publics et des industries extractives;621g;Mineurs de fond qualifiés et autres ouvriers qualifiés des industries d'extraction (carrières, pétrole, gaz...)
+62A2;Autres ouvriers qualifiés des travaux publics et des industries extractives;624d;Monteurs qualifiés en structures métalliques
+62B1;Câbleurs en électricité et électronique;622b;Câbleurs qualifiés, bobiniers qualifiés
+62B1;Câbleurs en électricité et électronique;628g;Ouvriers qualifiés divers de type industriel
+62B2;Mécaniciens monteurs, ajusteurs qualifiés;624a;Monteurs qualifiés d'ensembles mécaniques
+62B2;Mécaniciens monteurs, ajusteurs qualifiés;624g;Autres mécaniciens ou ajusteurs qualifiés (ou spécialité non reconnue)
+62B2;Mécaniciens monteurs, ajusteurs qualifiés;628a;Mécaniciens qualifiés de maintenance, entretien : équipements industriels
+62B3;Ouvriers qualifiés d’usinage des métaux;623f;Opérateurs qualifiés d'usinage des métaux travaillant à l'unité ou en petite série, moulistes qualifiés
+62B3;Ouvriers qualifiés d’usinage des métaux;623g;Opérateurs qualifiés d'usinage des métaux sur autres machines (sauf moulistes)
+62B4;Ouvriers qualifiés du traçage, découpage, formage et soudage des métaux;623a;Chaudronniers-tôliers industriels, opérateurs qualifiés du travail en forge, conducteurs qualifiés d'équipement de formage, traceurs qualifiés
+62B4;Ouvriers qualifiés du traçage, découpage, formage et soudage des métaux;623b;Tuyauteurs industriels qualifiés
+62B4;Ouvriers qualifiés du traçage, découpage, formage et soudage des métaux;623c;Soudeurs qualifiés sur métaux
+62C1;Ouvriers qualifiés de l’agroalimentaire;625d;Opérateurs de la transformation des viandes
+62C1;Ouvriers qualifiés de l’agroalimentaire;625e;Autres opérateurs et ouvriers qualifiés de l'industrie agricole et alimentaire (hors transformation des viandes)
+62C2;Ouvriers qualifiés de la métallurgie, de la production verrière et des matériaux de construction;626b;Autres opérateurs et ouvriers qualifiés : métallurgie, production verrière, matériaux de construction
+62C3;Ouvriers qualifiés de la chimie, de la plasturgie et des matériaux composites;625c;Autres opérateurs et ouvriers qualifiés de la chimie (y.c. pharmacie) et de la plasturgie
+62C4;Ouvriers qualifiés de l’eau, de l’énergie et du traitement des déchets;625h;Ouvriers qualifiés des autres industries (eau, gaz, énergie, chauffage)
+62C4;Ouvriers qualifiés de l’eau, de l’énergie et du traitement des déchets;628e;Ouvriers qualifiés de l'assainissement et du traitement des déchets
+62D1;Ouvriers qualifiés du textile, de l’habillement et du cuir;627a;Opérateurs qualifiés du textile et de la mégisserie
+62D1;Ouvriers qualifiés du textile, de l’habillement et du cuir;627b;Ouvriers qualifiés de la coupe des vêtements et de l'habillement, autres opérateurs de confection qualifiés
+62D1;Ouvriers qualifiés du textile, de l’habillement et du cuir;627c;Ouvriers qualifiés du travail industriel du cuir
+62D2;Ouvriers qualifiés du bois et de la fabrication de papier-carton;626c;Opérateurs et ouvriers qualifiés des industries lourdes du bois et de la fabrication du papier-carton
+62D2;Ouvriers qualifiés du bois et de la fabrication de papier-carton;627d;Ouvriers qualifiés de scierie, de la menuiserie industrielle et de l'ameublement
+62D3;Ouvriers qualifiés de la composition, de l’impression et du façonnage du papier-carton;627e;Ouvriers de la photogravure et des laboratoires photographiques et cinématographiques
+62D3;Ouvriers qualifiés de la composition, de l’impression et du façonnage du papier-carton;627f;Ouvriers de la composition et de l'impression, ouvriers qualifiés de la brochure, de la reliure et du façonnage du papier-carton
+62E1;Conducteurs qualifiés de lignes de production;622a;Opérateurs qualifiés sur machines automatiques en production électrique ou électronique
+62E1;Conducteurs qualifiés de lignes de production;625a;Pilotes d'installation lourde des industries de transformation : agroalimentaire, chimie, plasturgie, énergie
+62E1;Conducteurs qualifiés de lignes de production;626a;Pilotes d'installation lourde des industries de transformation : métallurgie, production verrière, matériaux de construction
+62E2;Régleurs qualifiés d’équipements de fabrication;628c;Régleurs qualifiés d'équipements de fabrication (travail des métaux, mécanique)
+62E2;Régleurs qualifiés d’équipements de fabrication;628d;Régleurs qualifiés d'équipements de fabrication (hors travail des métaux et mécanique)
+62E3;Ouvriers qualifiés des traitements thermiques et de surface;624f;Ouvriers qualifiés des traitements thermiques et de surface sur métaux
+62E4;Ouvriers qualifiés de contrôle et d’essais et de laboratoire (hors santé, hors imprimerie);622g;Plateformistes, contrôleurs qualifiés de matériel électrique ou électronique
+62E4;Ouvriers qualifiés de contrôle et d’essais et de laboratoire (hors santé, hors imprimerie);624e;Ouvriers qualifiés de contrôle et d'essais en mécanique
+62E4;Ouvriers qualifiés de contrôle et d’essais et de laboratoire (hors santé, hors imprimerie);625b;Ouvriers qualifiés et agents qualifiés de laboratoire : agroalimentaire, chimie, biologie, pharmacie
+62E4;Ouvriers qualifiés de contrôle et d’essais et de laboratoire (hors santé, hors imprimerie);628f;Agents qualifiés de laboratoire (sauf chimie, santé)
+62E5;Ouvriers qualifiés de maintenance et d’entretien des équipements industriels;628b;Electromécaniciens, électriciens qualifiés d'entretien : équipements industriels
+62E5;Ouvriers qualifiés de maintenance et d’entretien des équipements industriels;633d;Electriciens, électroniciens qualifiés en maintenance, entretien : équipements non industriels
+63A1;Ouvriers des parcs et jardins;631a;Jardiniers
+63B1;Maçons et ouvriers qualifiés du travail de la pierre;632a;Maçons qualifiés
+63B1;Maçons et ouvriers qualifiés du travail de la pierre;632b;Ouvriers qualifiés du travail de la pierre
+63B2;Charpentiers et couvreurs qualifiés;632c;Charpentiers en bois qualifiés
+63B2;Charpentiers et couvreurs qualifiés;632e;Couvreurs qualifiés
+63B3;Menuisiers qualifiés du bâtiment;632d;Menuisiers qualifiés du bâtiment
+63B3;Menuisiers qualifiés du bâtiment;632j;Monteurs qualifiés en agencement, isolation
+63B4;Plombiers, chauffagistes qualifiés;632f;Plombiers et chauffagistes qualifiés
+63B4;Plombiers, chauffagistes qualifiés;633b;Dépanneurs qualifiés en radiotélévision, électroménager, matériel électronique (salariés)
+63B5;Électriciens qualifiés du bâtiment;633a;Electriciens qualifiés de type artisanal (y.c. bâtiment)
+63B6;Peintres et ouvriers qualifiés de la finition du bâtiment;632g;Peintres et ouvriers qualifiés de pose de revêtements sur supports verticaux
+63B6;Peintres et ouvriers qualifiés de la finition du bâtiment;632h;Soliers moquetteurs et ouvriers qualifiés de pose de revêtements souples sur supports horizontaux
+63B7;Ouvriers qualifiés d'entretien général des bâtiments;632k;Ouvriers qualifiés d'entretien général des bâtiments
+63C1;Carrossiers qualifiés d’automobiles;634a;Carrossiers d'automobiles qualifiés
+63C2;Réparateurs qualifiés de véhicules et de biens d’équipement du foyer;633c;Electriciens, électroniciens qualifiés en maintenance entretien, réparation : automobile
+63C2;Réparateurs qualifiés de véhicules et de biens d’équipement du foyer;634c;Mécaniciens qualifiés en maintenance, entretien, réparation : automobile
+63C2;Réparateurs qualifiés de véhicules et de biens d’équipement du foyer;634d;Mécaniciens qualifiés de maintenance, entretien : équipements non industriels
+63C3;Métalliers, ébénistes et autres ouvriers qualifiés du travail des métaux et du bois;634b;Métalliers, serruriers qualifiés
+63C3;Métalliers, ébénistes et autres ouvriers qualifiés du travail des métaux et du bois;637a;Modeleurs (sauf modeleurs de métal), mouleurs-noyauteurs à la main, ouvriers qualifiés du travail du verre ou de la céramique à la main
+63C4;Couturiers et ouvriers qualifiés des autres fabrications;635a;Tailleurs et couturières qualifiés, ouvriers qualifiés du travail des étoffes (sauf fabrication de vêtements), ouvriers qualifiés de type artisanal du travail du cuir
+63C4;Couturiers et ouvriers qualifiés des autres fabrications;637d;Ouvriers qualifiés divers de type artisanal
+63D1;Bouchers, charcutiers;636a;Bouchers (sauf industrie de la viande)
+63D1;Bouchers, charcutiers;636b;Charcutiers (sauf industrie de la viande)
+63D2;Boulangers, pâtissiers;636c;Boulangers, pâtissiers (sauf activité industrielle)
+63E1;Cuisiniers et ouvriers qualifiés de la restauration;636d;Cuisiniers et commis de cuisine
+63F1;Ouvriers d’arts, ouvriers et techniciens des spectacles;637b;Ouvriers d'art
+63F1;Ouvriers d’arts, ouvriers et techniciens des spectacles;637c;Ouvriers et techniciens des spectacles vivants et audiovisuels
+64A1;Conducteurs routiers de transport en commun;641b;Conducteurs de véhicule routier de transport en commun (salariés)
+64A2;Conducteurs salariés de taxi et d'autres véhicules de transport individuel;642a;Conducteurs de taxi (salariés)
+64A2;Conducteurs salariés de taxi et d'autres véhicules de transport individuel;642b;Conducteurs de voiture particulière (salariés)
+64B1;Conducteurs de poids lourds;641a;Conducteurs routiers et grands routiers (salariés)
+64B2;Chauffeurs-livreurs, conducteurs de la collecte de déchets;643a;Conducteurs livreurs, coursiers (salariés)
+64B2;Chauffeurs-livreurs, conducteurs de la collecte de déchets;644a;Conducteurs de véhicule de ramassage des ordures ménagères
+65A1;Dockers et conducteurs d’engins lourds de manœuvre et de levage;651a;Conducteurs d'engin lourd de levage
+65A1;Dockers et conducteurs d’engins lourds de manœuvre et de levage;651b;Conducteurs d'engin lourd de manoeuvre
+65A1;Dockers et conducteurs d’engins lourds de manœuvre et de levage;652b;Dockers
+65B1;Caristes;652a;Ouvriers qualifiés de la manutention, conducteurs de chariots élévateurs, caristes
+65D1;Conducteurs de trains, matelots de la marine marchande;654a;Conducteurs qualifiés d'engins de transport guidés
+65D1;Conducteurs de trains, matelots de la marine marchande;656a;Matelots de la marine marchande, capitaines et matelots timoniers de la navigation fluviale (salariés)
+65D2;Ouvriers qualifiés sédentaires d'exploitation des transports;655a;Autres agents et ouvriers qualifiés (sédentaires) des services d'exploitation des transports
+67A1;Ouvriers peu qualifiés des travaux publics et des industries extractives;671a;Ouvriers non qualifiés des travaux publics de l'Etat et des collectivités locales
+67A1;Ouvriers peu qualifiés des travaux publics et des industries extractives;671b;Ouvriers non qualifiés des travaux publics, du travail du béton et de l'extraction, hors Etat et collectivités locales
+67A1;Ouvriers peu qualifiés des travaux publics et des industries extractives;676e;Ouvriers non qualifiés divers de type industriel
+67B1;Ouvriers peu qualifiés de l'électricité et de l'électronique;672a;Ouvriers non qualifiés de l'électricité et de l'électronique
+67B2;Ouvriers peu qualifiés de montage et contrôle en mécanique;673c;Ouvriers non qualifiés de montage, contrôle en mécanique et travail des métaux
+67B3;Ouvriers peu qualifiés du travail des métaux;673a;Ouvriers de production non qualifiés travaillant par enlèvement de métal
+67B3;Ouvriers peu qualifiés du travail des métaux;673b;Ouvriers de production non qualifiés travaillant par formage de métal
+67C1;Ouvriers peu qualifiés de l’agroalimentaire;674b;Ouvriers de production non qualifiés de la transformation des viandes
+67C1;Ouvriers peu qualifiés de l’agroalimentaire;674c;Autres ouvriers de production non qualifiés : industrie agro-alimentaire
+67C2;Ouvriers peu qualifiés de la métallurgie, de la production verrière et des matériaux de construction;674d;Ouvriers de production non qualifiés : métallurgie, production verrière, céramique, matériaux de construction
+67C3;Ouvriers peu qualifiés de la chimie, de la plasturgie et des matériaux composites;674a;Ouvriers de production non qualifiés : chimie, pharmacie, plasturgie
+67D1;Ouvriers peu qualifiés du textile, de l’habillement et du cuir;675a;Ouvriers de production non qualifiés du textile et de la confection, de la tannerie-mégisserie et du travail du cuir
+67D2;Ouvriers peu qualifiés du bois, de la fabrication de papier-carton et de l’impression;674e;Ouvriers de production non qualifiés : industrie lourde du bois, fabrication des papiers et cartons
+67D2;Ouvriers peu qualifiés du bois, de la fabrication de papier-carton et de l’impression;675b;Ouvriers de production non qualifiés du travail du bois et de l'ameublement
+67D2;Ouvriers peu qualifiés du bois, de la fabrication de papier-carton et de l’impression;675c;Ouvriers de production non qualifiés de l'imprimerie, presse, édition
+67E1;Ouvriers peu qualifiés de la réception et de l'expédition;676c;Ouvriers du tri, de l'emballage, de l'expédition, non qualifiés
+67E2;Manutentionnaires peu qualifiés et professions assimilées;676a;Manutentionnaires non qualifiés
+67E2;Manutentionnaires peu qualifiés et professions assimilées;676b;Déménageurs (hors chauffeurs-déménageurs), non qualifiés
+67E3;Agents peu qualifiés des services d'exploitation des transports;676d;Agents non qualifiés des services d'exploitation des transports
+68A1;Ouvriers peu qualifiés du gros œuvre du bâtiment;681a;Ouvriers non qualifiés du gros oeuvre du bâtiment
+68A2;Ouvriers peu qualifiés du second œuvre du bâtiment;681b;Ouvriers non qualifiés du second oeuvre du bâtiment
+68B1;Ouvriers peu qualifiés de l’entretien et de la réparation de véhicules;682a;Métalliers, serruriers, réparateurs en mécanique non qualifiés
+68B2;Ouvriers peu qualifiés du travail artisanal des matériaux;685a;Ouvriers non qualifiés divers de type artisanal
+68C1;Apprentis de l’artisanat alimentaire;683a;Apprentis boulangers, bouchers, charcutiers
+68D1;Ouvriers du nettoyage;684a;Nettoyeurs
+68D2;Ouvriers peu qualifiés de l’assainissement et du traitement des déchets;684b;Ouvriers non qualifiés de l'assainissement et du traitement des déchets
+69A1;Ouvriers agricoles de grandes cultures et de polyculture-élevage;691a;Conducteurs d'engin agricole ou forestier
+69A1;Ouvriers agricoles de grandes cultures et de polyculture-élevage;691e;Ouvriers agricoles sans spécialisation particulière
+69A2;Ouvriers du maraîchage, de l’horticulture et des pépinières;691c;Ouvriers du maraîchage ou de l'horticulture
+69A3;Ouvriers de la viticulture et de l’arboriculture fruitière;691d;Ouvriers de la viticulture ou de l'arboriculture fruitière
+69A4;Ouvriers de l’élevage;691b;Ouvriers de l'élevage
+69B1;Ouvriers forestiers;691f;Ouvriers de l'exploitation forestière ou de la sylviculture
+69C1;Ouvriers de la pêche et de l’aquaculture;692a;Marins-pêcheurs et ouvriers de l'aquaculture
